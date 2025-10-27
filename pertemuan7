@@ -1,0 +1,12 @@
+let pecahanUang = [5000, 2000, 1000, 500]; //daftar pecahan uang yang kita punya
+let jumlah = 6500; // total uang yang harus dibayar
+let hasil = []; // tempat untuk mentimpan uang yang akan digunakan
+
+for (let i = 0; i < pecahanUang.length; i++) {  // Meperiksa setiap Pecahan Uang dari yang terbesar sampai terkecil
+    while (jumlah >= pecahanUang[i]){   // selama Uang masih bisa dipakai (jumlah uang masih cukup besar)
+        jumlah -= pecahanUang[i];  // kurangi total uang dengan nilai koin
+        hasil.push(pecahanUang[i]);  // simpan koin yang dipakai ke dalam hasil
+  }
+    }
+
+console.log("Jumlah Pecahan Uang yang digunakan : ", hasil)  // Menampilkan hasil akhir
